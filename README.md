@@ -1,3 +1,5 @@
+
+
 # Agent Engineering Roadmap
 
 <p align="center">
@@ -321,6 +323,7 @@ agent-engineering-roadmap/
 ├── security/         # Prompt injection and agent security labs
 ├── study-groups/     # Cohort and workshop facilitation kit
 ├── showcases/        # Shareable demos with sample outputs
+├── domain-casebooks/ # Healthcare, finance, and enterprise case studies
 ├── labs/             # Guided exercises
 ├── lesson-plans/     # Instructor-ready lesson plans
 ├── patterns/         # Architecture pattern catalog
